@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093213440420",
+    "project_id": "bookapp-ba767",
+    "storage_bucket": "bookapp-ba767.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093213440420:android:984117d79c65bbac481931",
+        "android_client_info": {
+          "package_name": "com.example.bookapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAhpHbcfZ9mlfzJA7ZgPA4v_nhkQVxL3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
